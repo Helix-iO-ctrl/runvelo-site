@@ -351,21 +351,16 @@
     }
 
     function resultDIY() {
-      // The newsletter form posts to data-endpoint. While Cowork is wiring up
-      // the real automation, leave data-endpoint empty — the submit handler
-      // falls back to mailto so signups still reach Hayden.
-      // TODO[cowork]: set data-endpoint to the real POST URL when ready.
+      // Newsletter signup is wired to Beehiiv via embedded iframe.
+      // Beehiiv handles the email collection, double opt-in confirmation, and
+      // delivery directly. Form ID lives in the iframe src below.
       const newsletterBlock =
         '<div class="newsletter-block">' +
           '<div class="newsletter-block__eyebrow">Want monthly tips like this?</div>' +
-          '<h3 class="newsletter-block__headline">Get the AI Fit newsletter.</h3>' +
+          '<h3 class="newsletter-block__headline">Get Velo Notes.</h3>' +
           '<p class="newsletter-block__sub">Practical AI for small business owners. One short email a month. Unsubscribe in one click.</p>' +
-          '<form class="newsletter-form" data-newsletter data-endpoint="" data-source="quiz_diy" novalidate>' +
-            '<label class="visually-hidden" for="newsletter-email">Email</label>' +
-            '<input id="newsletter-email" class="newsletter-form__input" type="email" name="email" required placeholder="your@email.com" autocomplete="email">' +
-            '<button type="submit" class="btn btn--primary newsletter-form__submit">Subscribe <span class="arrow" aria-hidden="true">→</span></button>' +
-          '</form>' +
-          '<p class="newsletter-form__note">No spam. The first issue lands within 30 days.</p>' +
+          '<iframe class="newsletter-embed" src="https://subscribe-forms.beehiiv.com/4a4258ca-5d08-4e22-98c2-d1df4c0a7bef" data-test-id="beehiiv-embed" frameborder="0" scrolling="no" title="Subscribe to Velo Notes"></iframe>' +
+          '<p class="newsletter-form__note">No spam. First issue lands within 30 days.</p>' +
         '</div>';
 
       return {

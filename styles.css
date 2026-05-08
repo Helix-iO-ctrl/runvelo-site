@@ -874,6 +874,26 @@ small, .small { font-size: 14px; line-height: 1.5; }
   text-align: left;
 }
 
+/* Beehiiv iframe embed — replaces the old custom <form> for both
+   the homepage newsletter section and the quiz DIY result. */
+.newsletter-embed {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: 280px;
+  margin: var(--space-6) auto 0;
+  border: 0;
+  background-color: transparent;
+  color-scheme: light;
+}
+.newsletter-block:not(.newsletter-block--center) .newsletter-embed {
+  margin-left: 0;
+  margin-right: 0;
+}
+@media (max-width: 480px) {
+  .newsletter-embed { height: 320px; }
+}
+
 /* ---------- motion ---------- */
 .fade-in {
   opacity: 0;
