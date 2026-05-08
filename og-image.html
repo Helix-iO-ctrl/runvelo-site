@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1200, initial-scale=1">
+  <title>Velo · OG image template (1200×630)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@800&family=Crimson+Text:ital@1&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: #F8F4EC; }
+    .canvas {
+      width: 1200px;
+      height: 630px;
+      background: #F8F4EC;
+      position: relative;
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow: hidden;
+      color: #1A1814;
+      display: block;
+    }
+    .canvas::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 80% 110%, rgba(224,122,47,0.15), transparent 55%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .canvas > * { position: absolute; z-index: 1; }
+    .mark {
+      position: absolute;
+      top: 56px;
+      left: 64px;
+      font-weight: 800;
+      font-size: 28px;
+      color: #E07A2F;
+      letter-spacing: 0.03em;
+    }
+    .mark span { font-size: 26px; margin-right: 6px; }
+    .stack {
+      position: absolute;
+      top: 50%;
+      left: 64px;
+      transform: translateY(-50%);
+      max-width: 1080px;
+      line-height: 1.05;
+    }
+    .line-1 {
+      font-size: 96px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: #1A1814;
+      margin-bottom: 4px;
+    }
+    .line-2 {
+      font-family: 'Crimson Text', Georgia, serif;
+      font-style: italic;
+      font-size: 96px;
+      color: #E07A2F;
+      letter-spacing: -0.01em;
+    }
+    .url {
+      position: absolute;
+      bottom: 56px;
+      right: 64px;
+      font-size: 18px;
+      color: #6B655B;
+      letter-spacing: 0.04em;
+    }
+    .tag {
+      position: absolute;
+      bottom: 56px;
+      left: 64px;
+      font-size: 18px;
+      color: #6B655B;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="mark"><span>▶</span>VELO</div>
+    <div class="stack">
+      <div class="line-1">AI that meets you</div>
+      <div class="line-2">where you are.</div>
+    </div>
+    <div class="tag">AI that fits the work</div>
+    <div class="url">runvelo.io</div>
+  </div>
+</body>
+</html>
