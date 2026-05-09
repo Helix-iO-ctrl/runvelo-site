@@ -875,12 +875,14 @@ small, .small { font-size: 14px; line-height: 1.5; }
 }
 
 /* Beehiiv iframe embed — replaces the old custom <form> for both
-   the homepage newsletter section and the quiz DIY result. */
+   the homepage newsletter section and the quiz DIY result.
+   Heights tuned to fit the Beehiiv form's title + subtitle + email field
+   + Subscribe button without clipping. */
 .newsletter-embed {
   display: block;
   width: 100%;
-  max-width: 540px;
-  height: 280px;
+  max-width: 600px;
+  height: 480px;
   margin: var(--space-6) auto 0;
   border: 0;
   background-color: transparent;
@@ -890,8 +892,8 @@ small, .small { font-size: 14px; line-height: 1.5; }
   margin-left: 0;
   margin-right: 0;
 }
-@media (max-width: 480px) {
-  .newsletter-embed { height: 320px; }
+@media (max-width: 768px) {
+  .newsletter-embed { height: 540px; max-width: 100%; }
 }
 
 /* ---------- motion ---------- */
